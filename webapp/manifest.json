@@ -96,15 +96,7 @@
           "target": [
             "TargetView2"
           ]
-        },
-        {
-    "name": "Master2",
-    "pattern": "Master2/{ProductId}",
-    "target": [
-      "TargetMaster2",
-      "TargetDetail"
-    ]
-  }
+        }
       ],
       "targets": {
         "TargetView1": {
