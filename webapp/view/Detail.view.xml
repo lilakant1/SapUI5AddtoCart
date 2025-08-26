@@ -1,0 +1,33 @@
+<mvc:View xmlns="sap.m" xmlns:mvc="sap.ui.core.mvc"
+controllerName="addtocartfiori.controller.Detail"
+>
+<Page id="DetailPage" showNavButton="true" navButtonPress="onNavBackToDetail" title="Product Details" backgroundDesign="Solid">
+		<VBox id="vbox" class="sapUiMediumMargin detailPageContainer">
+			
+			<!-- Product Header -->
+			<ObjectHeader id="detail-object"
+				title="{ProductJSONModel>Name}"
+				number="{ProductJSONModel>Price}"
+				numberUnit="{ProductJSONModel>CurrencyCode}"
+				>
+					<statuses>
+			<ObjectStatus id="status2" text="{ProductJSONModel>Status}"/>
+		</statuses>
+				<attributes>
+				<ObjectAttribute id="weight" text="{ProductJSONModel>WeightMeasure} {ProductJSONModel>WeightUnit}" />
+		<ObjectAttribute id="width" text="{ProductJSONModel>Width} x {ProductJSONModel>Depth} x {ProductJSONModel>Height} {ProductJSONModel>DimUnit}" />
+					<ObjectAttribute id="object" text="{ProductJSONModel>SupplierName}" />
+					<ObjectAttribute id="object-desc" text="{ProductJSONModel>Description}" />
+				</attributes>
+			</ObjectHeader>
+			<!-- Description Section -->
+		</VBox>
+		<!-- Product Image Centered -->
+		<HBox justifyContent="Center">
+					<VBox>
+				<Image src="{ProductJSONModel>ProductPicUrl}" width="150px" />
+			</VBox>
+			</HBox>
+	</Page>
+
+</mvc:View>

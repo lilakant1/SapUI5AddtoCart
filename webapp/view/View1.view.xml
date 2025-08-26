@@ -1,0 +1,12 @@
+<mvc:View controllerName="addtocartfiori.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <SplitApp id="SplitAppDemo">
+	 <masterPages>
+    <mvc:XMLView id="masterView" viewName="addtocartfiori.view.Master2"/>
+  </masterPages>
+  <detailPages>
+    <mvc:XMLView id="detailView" viewName="addtocartfiori.view.Detail"/>
+  </detailPages>
+	</SplitApp>
+</mvc:View>

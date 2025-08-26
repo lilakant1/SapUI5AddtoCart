@@ -1,0 +1,95 @@
+/* Enter your custom styles here */
+
+.detailPageContainer {
+    background-color: #fafafa !important; /* Light clean bg */
+}
+
+.productImage {
+    border: 1px solid #ddd !important;
+    border-radius: 10px !important;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1) !important;
+    margin: 1rem !important;
+    padding: 0.5rem !important;
+    background-color: white !important;
+}
+
+.imageBox {
+    margin: 1rem 0 !important;
+}
+
+.descPanel {
+    margin-top: 1rem !important;
+    background-color: white !important;
+    border-radius: 8px !important;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08) !important;
+}
+
+.descText {
+    font-size: 1rem !important;
+    line-height: 1.5rem !important;
+    color: #444 !important;
+    margin: 10px 32px !important;
+}
+.titleName{
+    font-size: 40px !important;
+}
+
+.supplierName{
+    margin-left: 63px !important;
+}
+
+.productItem{
+    margin-top: 12px !important;
+}
+.boxMinHeight{
+    height: 400px !important;
+}
+.welcomePage{
+    text-align: center !important;
+    font-size: 30px !important;
+}
+.imageCenter{
+    margin: auto !important;
+    display: block !important;
+}
+.productNameLink{
+    font-size: 25px !important;
+    text-decoration: none;
+    margin: 10px 21px !important;
+}
+.statusBox{
+    margin: -17px 10px !important;
+    font-size: 16px !important;
+    color: rgb(255, 255, 255) !important;
+}
+.priceBox{
+    margin: -23px 6px !important;
+}
+.priceLabel{
+    font-size: 16px !important;
+    color: red !important;
+}
+.statusLabel{
+    font-size: 16px !important;
+    color: green !important;
+}
+.myCustomSearchField{
+    width: 50% !important;
+    display: block !important;
+    position: absolute !important;
+    z-index: 1 !important;
+    right: 34px !important;
+    background: none !important;
+    border: none !important;
+    margin-top: 6px !important;
+}
+.sapMListHdrText{
+    font-size: 24px !important;
+    color: rgb(51, 51, 51) !important;
+    font-weight: bolder !important;
+}
+.sapMTitleStyleAuto{
+    font-size: 27px !important;
+    margin: auto !important;
+    color: rgb(2, 81, 131) !important;
+}

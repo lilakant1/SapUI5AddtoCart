@@ -1,0 +1,54 @@
+<mvc:View xmlns="sap.m" xmlns:mvc="sap.ui.core.mvc" controllerName="addtocartfiori.controller.Welcome"
+  xmlns:f="sap.f"
+  xmlns:grid="sap.ui.layout.cssgrid"
+>
+<Page id="welcomePage" title="Welcome to the Store">
+<Panel id="panelForGridList" backgroundDesign="Transparent">
+<Carousel id="bannerCarousel"
+    loop="true"
+    backgroundDesign="Transparent">
+    <Image src="../banner/banner.jpg" alt="Banner1" width="100%" height="75%"  />
+    <Image src="../banner/banner1.jpg" alt="Banner2" width="100%" height="75%" />
+    <Image src="../banner/banner2.jpg" alt="Banner3" width="100%" height="75%"  /> 
+</Carousel>
+	
+    <SearchField id="searchField" enableSuggestions="true" placeholder="Search For Items in Stock" class="myCustomSearchField" liveChange="onSearch">
+            </SearchField>
+		<f:GridList
+			id="gridList"
+			headerText="Items In Stock"
+			items="{ProductJSONModel>/ProductCollection}">
+			<f:customLayout>
+				<grid:GridBoxLayout boxMinWidth="25rem" class="boxMinHeight"
+                />
+			</f:customLayout>
+		<f:GridListItem>
+         <Link text="{ProductJSONModel>Name}" press="onPromotedNamePress" class="productNameLink" />
+    <!-- Product Image -->
+    <Image src="{ProductJSONModel>ProductPicUrl}" width="300px" height="220px" class="imageCenter" />
+    
+    <!-- Status on top-right with custom styling -->
+    <HBox justifyContent="End" class="statusBox">
+        <Label text="{ProductJSONModel>Status}" class="statusLabel" />
+    </HBox>
+    
+    <VBox class="sapUiSmallMargin">
+        <layoutData>
+            <FlexItemData growFactor="1" shrinkFactor="0" />
+        </layoutData>
+
+        <!-- Name as clickable link -->
+        <!-- Price and Currency -->
+        <VBox class="priceBox">
+            <Label text="Price: {ProductJSONModel>Price}, {ProductJSONModel>CurrencyCode}" class="priceLabel" />
+        </VBox>
+    </VBox>
+</f:GridListItem>
+
+		</f:GridList>
+	</Panel>
+
+</Page>
+
+
+</mvc:View>

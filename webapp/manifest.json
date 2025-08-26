@@ -1,0 +1,135 @@
+{
+  "_version": "1.76.0",
+  "sap.app": {
+    "id": "addtocartfiori",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.18.5",
+      "toolsId": "99d32670-8328-46db-88fe-fcc7401f7f9c"
+    },
+    "dataSources": {
+      "localData" : {
+        "uri": "model/product.json",
+        "type": "JSON"
+      }
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": false,
+    "dependencies": {
+      "minUI5Version": "1.139.0",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "addtocartfiori.i18n.i18n"
+        }
+      },
+      "ProductJSONModel": {
+      "type": "sap.ui.model.json.JSONModel",
+      "dataSource": "localData"
+    }
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "controlAggregation": "pages",
+        "controlId": "app",
+        "transition": "slide",
+        "type": "View",
+        "viewType": "XML",
+        "path": "addtocartfiori.view",
+        "async": true,
+        "viewPath": "addtocartfiori.view"
+      },
+      "routes": [
+        {
+          "name": "RouteView1",
+          "pattern": ":?query:",
+          "target": [
+            "TargetView1"
+          ]
+        },
+        {
+          "name": "Detail",
+          "pattern": "Detail/{ProductId}",
+          "target": [
+            "TargetView2"
+          ]
+        },
+        {
+    "name": "Master2",
+    "pattern": "Master2/{ProductId}",
+    "target": [
+      "TargetMaster2",
+      "TargetDetail"
+    ]
+  }
+      ],
+      "targets": {
+        "TargetView1": {
+          "id": "View1",
+          "name": "View1"
+        },
+        "TargetView2": {
+          "id": "DetailPage",
+          "name": "Detail"
+        },
+         "TargetMaster2": {
+    "id": "master2",
+    "name": "Master2"
+  },
+  "TargetDetail": {
+    "id": "DetailPage",
+    "name": "Detail"
+  }
+      }
+    },
+    "rootView": {
+      "viewName": "addtocartfiori.view.App",
+      "type": "XML",
+      "id": "App",
+      "async": true
+    }
+  }
+}

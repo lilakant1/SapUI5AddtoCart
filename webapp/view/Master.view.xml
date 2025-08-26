@@ -1,0 +1,18 @@
+<mvc:View xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m" controllerName="addtocartfiori.controller.Master">
+<Page id="master1" title="Categories">
+  	<List id="category"
+		headerText="Products"
+		headerLevel="H2"
+		items="{
+			path: 'ProductJSONModel>/ProductCollectionStats/Filters/0/values'
+		}" >
+		<StandardListItem id="0"
+			title="{ProductJSONModel>text}"
+			counter="{ProductJSONModel>data}"
+			type="Navigation"
+          	press="onCategorySelect"
+			/>
+	</List>
+</Page>
+</mvc:View>

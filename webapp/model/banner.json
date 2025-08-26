@@ -1,0 +1,84 @@
+{
+  "PromotedCollection": [
+    {
+      "ProductId": "HT-1052",
+      "Name": "Notebook Lite 14",
+      "Price": 899,
+      "CurrencyCode": "EUR",
+      "ProductPicUrl": "../images/HT-1000.jpg",
+      "Status": "Available"
+    },
+    {
+      "ProductId": "HT-1053",
+      "Name": "Notebook Lite 15",
+      "Price": 999,
+      "CurrencyCode": "EUR",
+      "ProductPicUrl": "../images/HT-1001.jpg",
+      "Status": "OutOfStock"
+    },
+    {
+      "ProductId": "HT-1054",
+      "Name": "Notebook Lite 16",
+      "Price": 1199,
+      "CurrencyCode": "EUR",
+      "ProductPicUrl": "../images/HT-1002.jpg",
+      "Status": "Limited"
+    },
+    {
+      "ProductId": "HT-1055",
+      "Name": "Notebook Lite 17",
+      "Price": 1299,
+      "CurrencyCode": "EUR",
+      "ProductPicUrl": "../images/HT-1003.jpg",
+      "Status": "Available"
+    },
+    {
+      "ProductId": "HT-1056",
+      "Name": "Notebook Lite 18",
+      "Price": 1399,
+      "CurrencyCode": "EUR",
+      "ProductPicUrl": "../images/HT-1007.jpg",
+      "Status": "Available"
+    },
+    {
+      "ProductId": "HT-1057",
+      "Name": "ITelO Mini",
+      "Price": 299,
+      "CurrencyCode": "EUR",
+      "ProductPicUrl": "../images/HT-1020.jpg",
+      "Status": "OutOfStock"
+    },
+    {
+      "ProductId": "HT-1058",
+      "Name": "ITelO Vault Pro",
+      "Price": 459,
+      "CurrencyCode": "EUR",
+      "ProductPicUrl": "../images/HT-1021.jpg",
+      "Status": "Available"
+    },
+    {
+      "ProductId": "HT-1059",
+      "Name": "Comfort Easy 32GB",
+      "Price": 1679,
+      "CurrencyCode": "EUR",
+      "ProductPicUrl": "../images/HT-1022.jpg",
+      "Status": "Available"
+    },
+    {
+      "ProductId": "HT-1060",
+      "Name": "Comfort Senior 64GB",
+      "Price": 512,
+      "CurrencyCode": "EUR",
+      "ProductPicUrl": "../images/HT-1023.jpg",
+      "Status": "Limited"
+    },
+    {
+      "ProductId": "HT-1061",
+      "Name": "Flat XL Monitor",
+      "Price": 1230,
+      "CurrencyCode": "EUR",
+      "ProductPicUrl": "../images/HT-1037.jpg",
+      "Status": "OutOfStock"
+    }
+  ]
+}

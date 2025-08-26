@@ -1,0 +1,29 @@
+<mvc:View xmlns="sap.m" xmlns:mvc="sap.ui.core.mvc"
+xmlns:core="sap.ui.core"
+controllerName="addtocartfiori.controller.Master2"
+>
+ <Page id="master2" title="Products" 
+      showNavButton="true" navButtonPress="onBackToCategories">
+
+  <List id="productList"
+        items="{ProductJSONModel>/FilteredProducts}">
+    <items>
+      <ObjectListItem id="3" type="Active" press="onNavToProductList"
+	  		icon="{ProductJSONModel>ProductPicUrl}"
+			class="productItem"
+          title="{ProductJSONModel>Name}"
+          number="{ProductJSONModel>Price}"
+          numberUnit="{ProductJSONModel>CurrencyCode}"
+		  >
+		  <customData>
+        <core:CustomData key="toPage" value="detailPage" />
+        <core:CustomData key="ProductId" value="{ProductJSONModel>ProductId}" />
+    </customData>
+          <ObjectAttribute id="4" class="supplierName" text="Supplier Name: {ProductJSONModel>SupplierName}" />
+      </ObjectListItem>
+	  
+    </items>
+  </List>
+</Page>
+
+</mvc:View>
